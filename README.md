@@ -42,6 +42,7 @@ The dataset was originally constructed in our previous work [1,2].
 - dielectric_pbesol: Electronic, ionic, and total dielectric tensors calculated using **density functional perturbation theory (DFPT)** with the **PBEsol functional**.
 - phonon_pbesol: Phonon eigenfrequencies calculated using **DFPT with PBEsol**.
 - bandgap_ddh: Band gap values calculated using the **dielectric-dependent hybrid (DDH) method**.
+- tensor_frames: Inferred rotations that bring the tensors in dielectric_pbesol into the Cartesian frame of the structures read from st_pbesol with pymatgen, with how each was selected and diagnostics of its certainty (see [database/tensor_frames/README.md](database/tensor_frames/README.md)).
 
 ### Screening Dataset
 
